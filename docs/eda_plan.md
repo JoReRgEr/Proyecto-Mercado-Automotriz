@@ -43,7 +43,7 @@
 
 ## 4. Hipótesis de trabajo
 
-- **H1 — Fin de los clásicos:** la oferta informal está dominada por vehículos de 2015 en adelante y los autos previos a 2000 son minoritarios.
+- **H1 — Fin de los clásicos:** la oferta informal está dominada por vehículos de 2015 en adelante y los autos previos a 2000 son minoritarios. *(Hipótesis previa: al cerrar el análisis se adoptó la definición 2009–2015 inclusive —6 de 30 anuncios, 20,0%—, documentada en `conclusiones.md:12`.)*
 - **H2 — Predominio asiático:** Hyundai y Kia concentran la mayor parte de los anuncios; las marcas nuevas (Dongfeng, MG) aparecen, pero con poca cuota.
 - **H3 — Brecha formal–informal:** el precio informal por vehículo comparable es distinto al formal, pero la brecha no es concluyente porque el precio formal excluye impuestos.
 - **H4 — Eléctricos minoritarios y caros:** los EV representan una fracción pequeña de la oferta informal y se ubican en la parte alta de la distribución de precios.
