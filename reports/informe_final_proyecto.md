@@ -56,7 +56,7 @@ No faltan elementos críticos para la presentación universitaria.
 
 | Pregunta | Respuesta | Evidencia |
 |---|---|---|
-| P1. ¿Han quedado atrás los clásicos? | **No** | 30% de anuncios pre-2015; 83% de entrevistados perciben predominio de clásicos |
+| P1. ¿Han quedado atrás los clásicos? | **No** | 6 de 30 anuncios (20%) de 2009 a 2015; 83% de entrevistados perciben predominio de clásicos |
 | P2. ¿Qué marcas/tipos modernos predominan? | Hyundai, Kia; SUV | Hyundai 63% de anuncios; SUV 50% |
 | P3. ¿Qué se está importando? | Vehículos eléctricos (40% de importaciones 2025), marcas chinas | Catálogos Dongfeng (49 modelos) y BDC ONE (16 modelos) |
 | P4. ¿Qué papel tienen los eléctricos? | Problema (por ahora) | 3/30 en informal; 87% opinión negativa en entrevistas; apagones |

@@ -319,7 +319,7 @@ def _construir_registro(anuncio: Dict[str, Any]) -> Dict[str, Any]:
         "unidad_kilometraje": unidad_kilometraje,
         "transmision": transmision,
         "detalles_carroceria": anuncio.get("detalles_carroceria"),
-        "detalles_pintura": anuncio.get("detalles_carroceria"),
+        "detalles_pintura": None,  # sin fuente en raw; campo reservado
         "accesorios": anuncio.get("accesorios") or [],
         "problemas_tecnicos": anuncio.get("problemas_tecnicos") or [],
         "nivel_confianza": _nivel_confianza(atributos, anuncio),

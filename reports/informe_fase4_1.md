@@ -37,7 +37,7 @@ El enriquecimiento manual (precios EUR/MN y modelos poblados) está en **`mercad
 
 ### 2.2. Campos y grafías
 
-- El archivo manual usa `nivel_confianza` (no `nivel_confiencia`, como figuraba en el diccionario y en un test). Se conservó la grafía manual y se adaptó la prueba para aceptar ambas.
+- El archivo manual usa `nivel_confianza` (no `nivel_confiencia`, como figuraba en el diccionario). Se conservó la grafía manual y el código y las pruebas se alinearon a ella: `tests/test_fase3_data.py` y `tests/test_fase4_1_catalogos.py` validan únicamente `nivel_confianza` y ya no aceptan el typo como alternativa. No existe un caso de prueba dedicado al typo: la prueba falla cuando falta `nivel_confianza`, que es lo que ocurre con un registro que solo trae `nivel_confiencia`.
 - `DONGFENG_CUBA` sigue con `tipo_entidad: "otro"` aunque el crudo dice "Distribuidor oficial". **No se corrigió** (la auditoría lo dejó como recomendación).
 - `BDC_ONE` declara la marca **Mitsubishi**, pero su catálogo no muestra ningún modelo Mitsubishi. **Pendiente de verificar con la entidad.**
 
@@ -181,7 +181,7 @@ Pendiente / a tener en cuenta:
 | `docs/data_dictionary.md` | Esquemas de Revolico final, formal y catálogos |
 | `requirements.txt` | pandas, numpy, matplotlib, seaborn, jupyterlab, nbformat |
 | `tests/test_fase3_2_final.py` | `ano`, sin `nivel_confianza`, 30 registros |
-| `tests/test_fase3_data.py` | Acepta `nivel_confianza`/`nivel_confiencia` |
+| `tests/test_fase3_data.py` | Valida solo `nivel_confianza` (el typo `nivel_confiencia` ya no se acepta) |
 
 **No modificados (verificado)**
 
