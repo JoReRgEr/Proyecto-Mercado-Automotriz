@@ -41,10 +41,9 @@ def test_mercado_formal_procesado_valido():
     for registro in registros:
         for campo in campos_esenciales:
             assert campo in registro, f"Falta el campo '{campo}' en la entidad {registro.get('id_entidad')}"
-        # El archivo base manual usa 'nivel_confianza'; se aceptan ambas grafias.
-        assert (
-            "nivel_confianza" in registro or "nivel_confiencia" in registro
-        ), f"Falta el nivel de confianza en la entidad {registro.get('id_entidad')}"
+        assert "nivel_confianza" in registro, (
+            f"Falta el nivel de confianza en la entidad {registro.get('id_entidad')}"
+        )
 
 
 def test_ambiguedades_revolico_validas_y_consistentes():

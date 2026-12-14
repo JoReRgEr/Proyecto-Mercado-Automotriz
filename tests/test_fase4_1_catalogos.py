@@ -144,7 +144,7 @@ def test_mercado_formal_mantiene_estructura_manual():
         faltantes = [campo for campo in previo if campo not in registro]
         assert not faltantes, f"Se perdieron campos en {registro['id_entidad']}: {faltantes}"
         assert len(registro["precios"]) >= len(previo["precios"])
-        assert "nivel_confianza" in registro or "nivel_confiencia" in registro
+        assert "nivel_confianza" in registro
         assert registro["fecha_ultima_verificacion"] == previo["fecha_ultima_verificacion"]
 
 

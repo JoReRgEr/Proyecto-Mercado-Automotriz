@@ -127,16 +127,6 @@ def _extraer_modelo(texto: str, marca: Optional[str]) -> Optional[str]:
     return " ".join(modelo_tokens)
 
 
-def _extraer_tipo_vehiculo(texto: str) -> Optional[str]:
-    """Detecta tipo de vehículo con base en expresiones explícitas."""
-    lower = texto.lower()
-    if re.search(r"electric|el[eí]ctrico|\bv\b", lower):
-        return "eléctrico"
-    if re.search(r"\bmoto", lower):
-        return "moto"
-    return None
-
-
 def _extraer_kilometraje(texto: str) -> Tuple[Optional[float], Optional[str]]:
     """Extrae el kilometraje declarado y su unidad (km o millas)."""
     lower = texto.lower()
@@ -256,32 +246,32 @@ def _extraer_atributos(anuncio: Dict[str, Any]) -> List[Dict[str, Any]]:
 
     modelo = _extraer_modelo(texto, marca) or anuncio.get("modelo")
     if modelo:
-        atributos.append({"atributo": "modelo", "valor": modelo, "fragmento": titulo or descripcion, "nivel_confiancia": "media"})
+        atributos.append({"atributo": "modelo", "valor": modelo, "fragmento": titulo or descripcion, "nivel_confianza": "media"})
 
     anio = _extraer_anio(titulo) or anuncio.get("anio")
     if anio:
-        atributos.append({"atributo": "anio", "valor": anio, "fragmento": titulo, "nivel_confiencia": "alta"})
+        atributos.append({"atributo": "anio", "valor": anio, "fragmento": titulo, "nivel_confianza": "alta"})
 
     motorizacion = _extraer_motorizacion(texto) or anuncio.get("tipo_motorizacion")
     if motorizacion:
-        atributos.append({"atributo": "tipo_motorizacion", "valor": motorizacion, "fragmento": titulo or descripcion, "nivel_confiencia": "alta"})
+        atributos.append({"atributo": "tipo_motorizacion", "valor": motorizacion, "fragmento": titulo or descripcion, "nivel_confianza": "alta"})
 
     estado = _extraer_estado(texto) or anuncio.get("estado")
     if estado:
-        atributos.append({"atributo": "estado", "valor": estado, "fragmento": titulo or descripcion, "nivel_confiencia": "media"})
+        atributos.append({"atributo": "estado", "valor": estado, "fragmento": titulo or descripcion, "nivel_confianza": "media"})
 
     kilometraje, unidad_kilometraje = _extraer_kilometraje(texto)
     if kilometraje is not None:
-        atributos.append({"atributo": "kilometraje", "valor": kilometraje, "fragmento": titulo or descripcion, "nivel_confiencia": "alta"})
+        atributos.append({"atributo": "kilometraje", "valor": kilometraje, "fragmento": titulo or descripcion, "nivel_confianza": "alta"})
 
     transmision = _extraer_transmision(texto) or anuncio.get("transmision")
     if transmision:
-        atributos.append({"atributo": "transmision", "valor": transmision, "fragmento": titulo or descripcion, "nivel_confiencia": "alta"})
+        atributos.append({"atributo": "transmision", "valor": transmision, "fragmento": titulo or descripcion, "nivel_confianza": "alta"})
 
     return atributos
 
 
-def _nivel_confiancia(atributos: List[Dict[str, Any]], anuncio: Dict[str, Any]) -> str:
+def _nivel_confianza(atributos: List[Dict[str, Any]], anuncio: Dict[str, Any]) -> str:
     """Determina la confianza general del registro de procesamiento."""
     if atributos and anuncio.get("precio_original") is not None:
         return "alta"
@@ -332,7 +322,7 @@ def _construir_registro(anuncio: Dict[str, Any]) -> Dict[str, Any]:
         "detalles_pintura": anuncio.get("detalles_carroceria"),
         "accesorios": anuncio.get("accesorios") or [],
         "problemas_tecnicos": anuncio.get("problemas_tecnicos") or [],
-        "nivel_confianza": _nivel_confiancia(atributos, anuncio),
+        "nivel_confianza": _nivel_confianza(atributos, anuncio),
         "observaciones": (
             "Descripcion no disponible en el listado de Revolico."
             if not anuncio.get("descripcion_original")
