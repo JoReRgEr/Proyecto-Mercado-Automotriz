@@ -1068,10 +1068,10 @@
   },
   {
     "id_anuncio": "58361348",
-    "url": "https://www.revolico.com/item/2022-camioneta-hyundai-santa-fe-blanca-2022-chapa-y-certificado-precio-negociable-tlf-54833699-58361348",
+    "url": "https://www.revolico.com/item/2022-camioneta-hyundai-santa-fe-blanca-2022-chapa-y-certificado-precio-negociable-tlf-[REDACTED]-58361348",
     "fecha_extraccion": "2026-11-05T14:25:04.311989+00:00",
     "fecha_publicacion": "2026-11-05T13:42:55.484Z",
-    "titulo_original": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF 54833699",
+    "titulo_original": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF [REDACTED]",
     "descripcion_original": null,
     "precio_original": 32000,
     "moneda_original": "USD",
@@ -1099,19 +1099,19 @@
       {
         "atributo": "marca",
         "valor": "Hyundai",
-        "fragmento": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF 54833699",
+        "fragmento": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF [REDACTED]",
         "nivel_confiencia": "alta"
       },
       {
         "atributo": "modelo",
         "valor": "Santa Fe",
-        "fragmento": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF 54833699",
+        "fragmento": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF [REDACTED]",
         "nivel_confiencia": "media"
       },
       {
         "atributo": "anio",
         "valor": 2022,
-        "fragmento": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF 54833699",
+        "fragmento": "🚗 2022 🚗 CAMIONETA HYUNDAI SANTA FE BLANCA 2022 - CHAPA Y CERTIFICADO - PRECIO NEGOCIABLE. TLF [REDACTED]",
         "nivel_confiencia": "alta"
       }
     ],
@@ -1120,10 +1120,10 @@
   },
   {
     "id_anuncio": "58361131",
-    "url": "https://www.revolico.com/item/2023-hyundai-palisade-ultimate-limited-2023-chapa-y-certificado-precio-negociable-tlf-54833699-58361131",
+    "url": "https://www.revolico.com/item/2023-hyundai-palisade-ultimate-limited-2023-chapa-y-certificado-precio-negociable-tlf-[REDACTED]-58361131",
     "fecha_extraccion": "2026-11-05T14:25:04.311994+00:00",
     "fecha_publicacion": "2026-11-05T13:42:51.559Z",
-    "titulo_original": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF 54833699",
+    "titulo_original": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF [REDACTED]",
     "descripcion_original": null,
     "precio_original": 45000,
     "moneda_original": "USD",
@@ -1151,19 +1151,19 @@
       {
         "atributo": "marca",
         "valor": "Hyundai",
-        "fragmento": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF 54833699",
+        "fragmento": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF [REDACTED]",
         "nivel_confiencia": "alta"
       },
       {
         "atributo": "modelo",
         "valor": "Palisade",
-        "fragmento": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF 54833699",
+        "fragmento": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF [REDACTED]",
         "nivel_confiencia": "media"
       },
       {
         "atributo": "anio",
         "valor": 2023,
-        "fragmento": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF 54833699",
+        "fragmento": "🚗 2023 🚗 HYUNDAI PALISADE ULTIMATE LIMITED 2023 - CHAPA Y CERTIFICADO. PRECIO NEGOCIABLE. TLF [REDACTED]",
         "nivel_confiencia": "alta"
       }
     ],

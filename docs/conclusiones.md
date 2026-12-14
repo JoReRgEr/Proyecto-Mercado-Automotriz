@@ -9,7 +9,7 @@
 
 ### P1: ¿Ha quedado atrás la época de los automóviles clásicos en La Habana?
 
-**No.** Los datos del mercado informal muestran vehículos desde 2009 hasta 2026, con 30% de anuncios de vehículos anteriores a 2015. El 83% de las personas entrevistadas perciben que predominan los autos clásicos en las calles. Los clásicos persisten por necesidad económica y facilidad de reparación, no por preferencia.
+**No.** Los datos del mercado informal muestran vehículos desde 2009 hasta 2026: 6 de 30 anuncios (20%) son de vehículos de 2009 a 2015, es decir, con 11 años o más a 2026 (definición usada en todo el análisis); 21 de 30 (70%) son de 2021-2026. El 83% de las personas entrevistadas perciben que predominan los autos clásicos en las calles. Los clásicos persisten por necesidad económica y facilidad de reparación, no por preferencia.
 
 ### P2: ¿Qué tipos y marcas de automóviles modernos circulan con mayor presencia?
 
@@ -24,7 +24,7 @@ Según los catálogos formales, se importan vehículos de:
 
 ### P4: ¿Qué papel desempeñan los vehículos eléctricos? ¿Ventaja o problema?
 
-**Problema, por ahora.** Aunque los eléctricos son visibles en los catálogos formales (21 de 65 modelos), su adopción en el mercado informal es muy limitada (3 de 30 anuncios). El 87% de las personas entrevistadas tienen opinión negativa sobre vehículos eléctricos, relacionado con los apagones (más de 20 horas de interrupción diaria) y la falta de infraestructura de carga. Los eléctricos cuestan aproximadamente el doble que los de combustión y no son asequibles para la mayoría (salario medio ~6.930 CUP).
+**Problema, por ahora.** Aunque los eléctricos son visibles en los catálogos formales (21 de 65 modelos), su adopción en el mercado informal es muy limitada (3 de 30 anuncios). El 87% de las personas entrevistadas tienen opinión negativa sobre vehículos eléctricos, relacionado con los apagones (más de 20 horas de interrupción diaria) y la falta de infraestructura de carga. La prima de precio de los eléctricos frente a los de combustión **varía según la fuente y no es uniforme** —1,19× en la mediana de Revolico (35.000 vs 29.500 USD), 1,09× en el conjunto de los catálogos (33.682 vs 31.028 EUR), 0,95× en Dongfeng y 1,59× en BDC ONE—, por lo que en algunos segmentos es prácticamente 1×; siguen sin ser asequibles para la mayoría (salario medio ~6.930 CUP).
 
 ### P5: ¿Cómo afecta la llegada de nuevas marcas al mercado informal cubano?
 
